@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Nugie & Lina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="no-scroll">
+
+  <!-- TAHAP 1: COVER AWAL (NAIK KE ATAS & HILANG SAAT DIKLIK) -->
+  <section id="cover" class="cover">
+    <div class="cover-overlay"></div>
+    <div class="cover-content">
+      <p class="cover-eyebrow anim-open anim-zoom">THE WEDDING OF</p>
+      <h1 class="cover-title anim-open anim-left">Nugie & Lina</h1>
+      <p class="cover-to anim-open anim-zoom">Kepada Bapak/Ibu/Saudara/i</p>
+      <h3 id="guest-name" class="guest-name anim-open anim-left">Tamu Undangan</h3>
+      <button id="btn-open" type="button" class="btn-open anim-open anim-zoom">
+        <span>✉</span> Buka Undangan
+      </button>
+    </div>
+  </section>
+
+  <!-- TAHAP 2A: PANEL KIRI DESKTOP (BEDA DARI COVER, FIXED / TIDAK IKUT SCROLL) -->
+<aside id="left-panel" class="left-panel hidden" aria-label="Informasi Undangan">
+  <div class="left-overlay"></div>
+  <div class="left-content">
+    <p class="left-eyebrow reveal reveal-zoom">OUR WEDDING INVITATION</p>
+    <h2 class="left-title reveal reveal-left">Nugie & Lina</h2>
+    <p class="left-quote reveal reveal-zoom">
+      "Pernikahan bukan tentang menemukan seseorang yang selalu sejalan, tetapi tentang belajar berjalan bersama meskipun memiliki banyak perbedaan."
+    </p>
+  </div>
+</aside>
+
+  <!-- TOMBOL MUSIK MELAYANG -->
+  <button id="btn-music" type="button" class="music-btn hidden" aria-label="Putar atau jeda musik">
+    ♪
+  </button>
+
+  <!-- TAHAP 2B: ISI UNDANGAN (DI LAPTOP: KANAN SCROLLABLE | DI HP: FULL LAYAR) -->
+  <main id="main-content" class="main-panel hidden">
+
+    <!-- 1. HERO ADAT JAWA (SLIDESHOW OTOMATIS) -->
+    <section class="hero-section">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('images/pembuka-2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/pembuka.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/pembuka3.jpg');"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <p class="eyebrow reveal reveal-zoom">THE WEDDING OF</p>
+        <h2 class="hero-title reveal reveal-left">Nugie & Lina</h2>
+        <div class="divider reveal reveal-zoom"></div>
+        <p class="hero-date reveal reveal-left">RABU, 06 JANUARI 2027</p>
+      </div>
+    </section>
+
+    <!-- 2. COUNTDOWN -->
+    <section class="countdown-section">
+      <div class="countdown-overlay"></div>
+      <div class="countdown-inner">
+        <p class="eyebrow reveal reveal-zoom">MENUJU HARI BAHAGIA</p>
+        <h2 class="countdown-heading reveal reveal-left">Save The Date</h2>
+
+        <div class="countdown-grid reveal reveal-zoom">
+          <div class="cd-box"><span id="days">00</span><small>Hari</small></div>
+          <div class="cd-box"><span id="hours">00</span><small>Jam</small></div>
+          <div class="cd-box"><span id="minutes">00</span><small>Menit</small></div>
+          <div class="cd-box"><span id="seconds">00</span><small>Detik</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROFIL PASANGAN + SOSMED IG -->
+    <section class="couple-section">
+      <p class="eyebrow-dark reveal reveal-zoom">CALON PENGANTEN</p>
+      <h2 class="section-heading reveal reveal-left">Nugie & Lina</h2>
+
+      <div class="couple-stack">
+        <div class="couple-card reveal reveal-zoom">
+          <div class="couple-photo-frame">
+            <img src="images/PROFIL2.jpeg" alt="Nugie Wisiardi" />
+          </div>
+          <h3>Nugie Wisiardi, A.Md.T.</h3>
+          <p class="couple-parents">Putra dari Bapak Hendra Wijaya & Ibu Siti Aminah</p>
+          <a
+            href="https://instagram.com/nugiewisiardi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ig-link"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 1.8A4 4 0 0 0 3.8 7.8v8.4a4 4 0 0 0 4 4h8.4a4 4 0 0 0 4-4V7.8a4 4 0 0 0-4-4H7.8zm8.95 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/>
+            </svg>
+            <span>@nugiewisiardi</span>
+          </a>
+        </div>
+
+        <div class="couple-amp reveal reveal-zoom">&</div>
+
+        <div class="couple-card reveal reveal-left">
+          <div class="couple-photo-frame">
+            <img src="images/PROFIL 1.jpg" alt="Lina" />
+          </div>
+          <h3>Lina Safrina, S.Math</h3>
+          <p class="couple-parents">Putri dari Bapak Ahmad Fauzi & Ibu Dewi Lestari</p>
+          <a
+            href="https://instagram.com/lina"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ig-link"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 1.8A4 4 0 0 0 3.8 7.8v8.4a4 4 0 0 0 4 4h8.4a4 4 0 0 0 4-4V7.8a4 4 0 0 0-4-4H7.8zm8.95 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/>
+            </svg>
+            <span>@lina</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. QUOTE QS. AR-RUM: 21 + 3 FOTO KECIL -->
+    <section class="quote-section">
+      <div class="quote-overlay"></div>
+      <div class="quote-content">
+        <p class="quote-text reveal reveal-zoom">
+          " Dan di antara tanda-tanda kekuasaan-Nya diciptakan-Nya untukmu pasangan hidup dari jenismu sendiri supaya kamu dapat ketenangan hati dan dijadikan-Nya kasih sayang di antara kamu. Sesungguhnya yang demikian menjadi tanda-tanda kebesaran-Nya bagi orang-orang yang berpikir. "
+        </p>
+        <p class="quote-source reveal reveal-left">( QS. Ar - Rum 21 )</p>
+        <div class="divider center-divider reveal reveal-zoom"></div>
+
+        <div class="mini-gallery reveal reveal-zoom">
+          <img src="images/fotokecil1.jpg" alt="Potret 1" />
+          <img src="images/fotokecil2.jpg" alt="Potret 2" />
+          <img src="images/ftokecil3.jpg" alt="Potret 3" />
+          <img src="images/fotokecil5.jpg" alt="Potret 4" />
+          <img src="images/fotokecil4.jpg" alt="Potret 5" />
+          <img src="images/fotokecil6.jpg" alt="Potret 6" />
+          <img src="images/fotokecil7.jpg" alt="Potret 7" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WEDDING EVENT -->
+    <section class="event-section">
+      <h2 class="section-heading reveal reveal-zoom">Wedding Event</h2>
+
+      <div class="event-card reveal reveal-left">
+        <div class="event-photo">
+          <img src="images/wedding event.jpg" alt="Foto Adat Jawa Nugie & Lina" />
+        </div>
+
+        <div class="event-body">
+          <div class="event-side-title">
+            <span>AKAD NIKAH</span>
+          </div>
+          <div class="event-details">
+            <p class="event-date">Rabu, 06 Januari 2027</p>
+            <p class="event-time">Pukul : 09.00 WIB - Selesai</p>
+            <div class="pin-icon">📍</div>
+            <p class="event-label">Lokasi Acara :</p>
+            <p class="event-address">
+              medan<br />
+              indonesia
+            </p>
+            <a
+              href="https://maps.app.goo.gl/ukcH1Vztn11ehs4i7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-map"
+            >
+              📍 Lihat Lokasi
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WEDDING GALLERY -->
+    <section class="gallery-section">
+      <div class="gallery-title-wrap reveal reveal-zoom">
+        <span class="ghost-title">Gallery Penganten</span>
+        <h2 class="gallery-heading">Gallery Penganten</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="images/GALERI 1.jpg" alt="Galeri 1" class="reveal reveal-left" />
+        <img src="images/GALERI 2.jpg" alt="Galeri 2" class="reveal reveal-zoom" />
+        <img src="images/GALERI 3.jpg" alt="Galeri 3" class="reveal reveal-left" />
+        <img src="images/GALERI 4.jpg" alt="Galeri 4" class="reveal reveal-zoom" />
+      </div>
+    </section>
+
+    <!-- 7. AMPLOP DIGITAL -->
+    <section class="gift-section">
+      <h2 class="section-heading reveal reveal-zoom">Amplop Digital</h2>
+      <p class="section-desc reveal reveal-left">
+        Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika ingin memberikan tanda kasih, dapat melalui rekening berikut:
+      </p>
+      <div class="gift-card reveal reveal-zoom">
+        <p class="bank-name">Bank BCA</p>
+        <p class="account-number">1234567890</p>
+        <p class="account-holder">a.n. Nugie Wisiardi</p>
+        <button type="button" class="btn-outline btn-copy" data-copy="1234567890">
+          Salin Rekening
+        </button>
+      </div>
+    </section>
+
+    <!-- 8. RSVP & UCAPAN -->
+    <section class="rsvp-section">
+      <h2 class="section-heading reveal reveal-zoom">Ucapan & RSVP</h2>
+      <form id="rsvp-form" class="rsvp-form reveal reveal-left">
+        <input type="text" id="rsvp-name" placeholder="Nama Anda" required />
+        <select id="rsvp-status" required>
+          <option value="Hadir">Akan Hadir</option>
+          <option value="Masih Ragu">Masih Ragu</option>
+          <option value="Tidak Hadir">Belum Bisa Hadir</option>
+        </select>
+        <textarea id="rsvp-message" rows="3" placeholder="Tulis doa dan ucapan..." required></textarea>
+        <button type="submit" class="btn-map">Kirim Ucapan</button>
+      </form>
+
+      <div id="wishes-list" class="wishes-list reveal reveal-zoom">
+        <div class="wish-item">
+          <div class="wish-header">
+            <strong>Kik Aaw</strong>
+            <span class="badge">Hadir</span>
+          </div>
+          <p>Selamat menempuh hidup baru Nugie & Lina, semoga sakinah mawaddah warahmah!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FOOTER THANK YOU -->
+    <footer class="footer-section">
+      <div class="footer-overlay"></div>
+      <div class="footer-content">
+        <h2 class="thank-you reveal reveal-zoom">Thank You</h2>
+        <div class="heart-line reveal reveal-zoom">
+          <span></span>
+          <b>♡</b>
+          <span></span>
+        </div>
+        <h3 class="footer-names reveal reveal-left">Nugie & Lina</h3>
+      </div>
+    </footer>
+
+    <!-- CREDIT JASA PEMBUAT (PALING BAWAH) -->
+    <div class="vendor-credit reveal reveal-zoom">
+      <p class="vendor-label">Digital Invitation by</p>
+      <a
+        href="https://instagram.com/lynwiepress"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="vendor-brand"
+        aria-label="Lynwie Press"
+      >
+        <img src="images/asli logo.png" alt="Logo Lynwie Press" class="vendor-logo" />
+        <span class="vendor-name">Lynwie Press</span>
+      </a>
+    </div>
+
+  </main>
+
+  <audio id="bg-music" src="audio/bermuara rizky febian mahalini.mp3" loop preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
